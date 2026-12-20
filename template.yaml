@@ -1,0 +1,32 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: FogSafe - Intelligent Winter Commute Protection
+Globals:
+  Function:
+    Timeout: 30
+    MemorySize: 512
+    Runtime: python3.12
+Resources:
+  FogSafeFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: FogSafeFunction
+      Handler: app.lambda_handler.handler
+      Events:
+        FogSafeApi:
+          Type: Api
+          Properties:
+            Path: /{proxy+}
+            Method: ANY
+        FogSafeRoot:
+          Type: Api
+          Properties:
+            Path: /
+            Method: ANY
+    Metadata:
+      SamResourceId: FogSafeFunction
+Outputs:
+  FogSafeApiUrl:
+    Description: FogSafe API Gateway endpoint
+    Value:
+      Fn::Sub: https://${ServerlessRestApi}.execute-api.${AWS::Region}.amazonaws.com/Prod/

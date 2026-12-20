@@ -1,0 +1,10 @@
+backend/package/
+backend/.aws-sam/
+backend/.venv/
+backend/__pycache__/
+frontend/node_modules/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
