@@ -122,6 +122,47 @@ Watch FogSafe in action:
 
 ---
 
+
+Actually PROJECT Structure has been misplaced in repository so please struture it properly and it will run.
+Project Structure
+
+FogSafe/
+│
+├── backend/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   ├── config.py
+│   │   ├── risk_engine.py
+│   │   ├── route_service.py
+│   │   ├── weather_service.py
+│   │   └── security.py
+│   │
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── index.html
+│   ├── main.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   ├── RouteMap.jsx
+│   ├── services/
+│   │   ├── api.js
+│   │   └── geocoding.js
+│   ├── package.json
+│   └── vite.config.js
+│
+├── README.md
+└── .gitignore
+
+Backend
+
+Built with FastAPI and Python to handle route processing, weather data retrieval, security validation, and weather-risk calculations.
+
+Frontend
+
+Built with React and Vite to provide the user interface, route selection, and risk visualization.
 📌 Project Status
 
 Hackathon project.
