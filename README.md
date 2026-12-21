@@ -163,6 +163,13 @@ Built with FastAPI and Python to handle route processing, weather data retrieval
 Frontend
 
 Built with React and Vite to provide the user interface, route selection, and risk visualization.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d9741c18-7257-4094-87dc-bc5a84d092ca" />
+
+
+
+
+
+
 📌 Project Status
 
 Hackathon project.
